@@ -26,6 +26,17 @@
 * 📦 **Не требует установки (Portable) / No Installation Required:** программа готова к работе сразу после скачивания — просто запустите файл *(Portable app — just download and run, no installer needed)*.
 * 🚀 **Автозапуск с Windows / Run at Startup:** в настройках есть удобный переключатель для автоматического запуска вместе с системой *(Built-in option to start automatically with Windows)*.
 * 🎨 **Дизайн Windows 11 / Windows 11 Style:** аккуратный интерфейс, стилизованный под современную ОС *(оптимизировано для Windows 11; на Windows 10 и других версиях внешний вид может незначительно отличаться / optimized for Windows 11; appearance on Windows 10 and other versions may vary slightly)*.
+* 🌓 **Адаптация под тему Windows / Windows Theme Sync:** интерфейс автоматически подстраивается под светлую или тёмную тему вашей системы *(Automatically adapts to your Windows light or dark system theme)*.
+* ✨ **Плавные анимации / Smooth Animations:** аккуратные и лёгкие анимации интерфейса для приятного использования *(Subtle and smooth UI animations for a polished user experience)*.
+* 🌍 **Два языка интерфейса / Bilingual Interface:** поддержка русского и английского языков *(Full support for both English and Russian languages)*.
+* ⚙️ **Быстрый доступ к параметрам звука Windows / Classic Windows Sound Settings:** кнопка мгновенного открытия системного окна управления устройствами (`mmsys.cpl`) без копания в меню *(One-click shortcut to the classic Windows Sound control panel window)*.
+* ✏️ **Переименование устройств / Custom Device Names:** задавайте свои короткие и понятные названия вместо длинных системных имён — они сохраняются даже после отключения и повторного подключения устройства *(Give your devices short, custom names instead of long system labels — saved even after unplugging and reconnecting)*.
+* ⌨️ **Горячие клавиши / Global Hotkeys:** назначайте свои сочетания клавиш для быстрого выключения звука, микрофона или мгновенного переключения устройства вывода прямо во время игры или работы *(Bind custom hotkeys to mute/unmute audio, toggle your mic, or switch output devices on the fly)*.
+* 🖱️ **Быстрые действия и подсказка в трее / Tray Tooltip & Mouse Shortcuts:** при наведении на иконку появляется удобная подсказка, а клики кнопками мыши позволяют мгновенно открыть микшер, выключить звук или микрофон *(Hovering over the tray icon shows a helpful tooltip, with quick mouse click actions to open the mixer or mute audio and mic)*.
+* 🔊 **Звуковые уведомления (с возможностью отключения) / Toggleable Sound Notifications:** приятные звуковые сигналы при включении/выключении звука и микрофона, которые при желании можно отключить в настройках *(Audio cues when muting/unmuting sound or mic, with an option to turn them off in settings)*.
+* 📜 **Компактное окно со скроллом / Compact Scrollable UI:** даже если у вас подключено много устройств или запущено много программ в микшере, окно не растягивается на весь экран — внутри появляется удобная прокрутка *(Even with many audio devices or active apps in the mixer, the window stays compact with smooth scrolling)*.
+
+
 
 ---
 
