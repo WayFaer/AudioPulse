@@ -54,7 +54,8 @@
 
 The app is completely free. If **AudioPulse** proved useful and saved your time, you can buy the author a coffee — it motivates me to release updates more often!
 
-* 👉 **[Поддержать на Boosty / Buy me a coffee (Карты РФ и мир)]([https://boosty.to](https://boosty.to/wayfaer/single-payment/donation/847776/target?share=target_link))**
+* ☕ **[Поддержать проект на Boosty / Buy me a coffee](https://boosty.to/wayfaer/single-payment/donation/847776/target?share=target_link)**
+
 
 ---
 *© 2026 WayFaer. All rights reserved.*
