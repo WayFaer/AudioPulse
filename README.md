@@ -6,6 +6,17 @@
 
 ---
 
+## 🖼️ Скриншоты / Screenshots
+
+<img width="450" height="566" alt="image" src="https://github.com/user-attachments/assets/6803b513-cb86-44b9-b029-0735ce3dcc85" />
+<img width="497" height="523" alt="image" src="https://github.com/user-attachments/assets/53efbfd6-7509-4dc6-a133-be1843af062f" />
+<img width="435" height="550" alt="image" src="https://github.com/user-attachments/assets/fe3dd369-6603-4b23-8393-d955bf93b967" />
+<img width="496" height="522" alt="image" src="https://github.com/user-attachments/assets/1e573293-f245-48de-9920-338f296792fc" />
+
+
+
+---
+
 ## ✨ Возможности / Features
 
 * 🎙️ **Управление микрофоном / Microphone Control:** быстрое включение и отключение звука микрофона в один клик *(Quick one-click mic mute/unmute)*.
@@ -20,10 +31,9 @@
 
 ## 📥 Скачать и запустить / Download & Run
 
-1. Перейдите в раздел **[Releases](../../releases)** справа и скачайте последнюю версию программы.
-2. Запустите скачанный файл (установка не требуется) — иконка **AudioPulse** появится в системном трее рядом с часами.
-
-*(Go to the **[Releases](../../releases)** section on the right, download the latest version, and run it — no installation required. The **AudioPulse** icon will appear in your system tray).*
+1. Перейдите в раздел **[Releases](../../releases)** справа и скачайте последнюю версию (`AudioPulse.exe`).
+2. **Важно / Note:** Поместите скачанный файл в отдельную папку (например, `C:\Program Files\AudioPulse` или в папку на диске D), так как при первом запуске программа создаёт рядом с собой файл настроек *(Place the file in a dedicated folder before running, as the app creates a configuration file next to the executable on first launch)*.
+3. Запустите файл — иконка **AudioPulse** появится в системном трее рядом с часами.
 
 ---
 
